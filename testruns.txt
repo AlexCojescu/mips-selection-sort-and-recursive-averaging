@@ -1,0 +1,63 @@
+Enter the number of assignments (between 1 and 25): 3
+Enter score: 70
+Enter score: 80
+Enter score: 90
+Original scores: 70 80 90 
+Sorted scores (in descending order): 90 80 70 
+Enter the number of (lowest) scores to drop: 0
+Average (rounded down) with dropped scores removed: 80
+
+-- program is finished running --
+
+Enter the number of assignments (between 1 and 25): 4
+Enter score: 50
+Enter score: 60
+Enter score: 70
+Enter score: 80
+Original scores: 50 60 70 80 
+Sorted scores (in descending order): 80 70 60 50 
+Enter the number of (lowest) scores to drop: 1
+Average (rounded down) with dropped scores removed: 70
+
+-- program is finished running --
+
+
+Enter the number of assignments (between 1 and 25): 5
+Enter score: 50
+Enter score: 40
+Enter score: 70
+Enter score: 80
+Enter score: 100
+Original scores: 50 40 70 80 100 
+Sorted scores (in descending order): 100 80 70 50 40 
+Enter the number of (lowest) scores to drop: 0
+Average (rounded down) with dropped scores removed: 68
+
+-- program is finished running --
+
+Enter the number of assignments (between 1 and 25): 5
+Enter score: 50
+Enter score: 50
+Enter score: 50
+Enter score: 50
+Enter score: 50
+Original scores: 50 50 50 50 50 
+Sorted scores (in descending order): 50 50 50 50 50 
+Enter the number of (lowest) scores to drop: 2
+Average (rounded down) with dropped scores removed: 50
+
+-- program is finished running --
+
+Enter the number of assignments (between 1 and 25): 4
+Enter score: 55
+Enter score: 65
+Enter score: 75
+Enter score: 85
+Original scores: 55 65 75 85 
+Sorted scores (in descending order): 85 75 65 55 
+Enter the number of (lowest) scores to drop: 3
+Average (rounded down) with dropped scores removed: 85
+
+-- program is finished running --
+
+
